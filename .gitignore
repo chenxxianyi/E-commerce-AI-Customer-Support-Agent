@@ -1,0 +1,34 @@
+# OS / editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# Local secrets and environment files
+.env
+.env.*
+*.pem
+*.key
+
+# Dependencies and logs
+node_modules/
+*.log
+.pnpm-store/
+
+# Generated build intermediates (recreated by the build scripts)
+visual/_build/annotations/
+visual/_build/src/
+visual/_build/manifest.json
+visual/_build/qa/
+visual/_build/qa-page/
+visual/_build/qa-report.json
+research/_build/report.md
+research/_build/report.annotations.json
+research/_build/manifest.json
+research/_build/qa/
+
+# Local verification / screenshots
+**/qa-report.json
+gh-check.mjs
