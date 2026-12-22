@@ -1,5 +1,5 @@
 // Build annotation JSON files for render.mjs and prepare processed Markdown copies.
-// Source docs stay untouched in docs/; copies live in visual/_build/src/.
+// Source docs stay untouched in the 产品/ root; copies live in 产品/visual/_build/src/.
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -52,7 +52,7 @@ const docs = [
   },
   {
     id: '01-roadmap',
-    srcPath: resolve(root, 'docs/01-AI产品经理转行学习路线.md'),
+    srcPath: resolve(root, '01-AI产品经理转行学习路线.md'),
     out: '01-roadmap.html',
     meta: {
       title: '从全栈开发到 AI 产品经理：12 周转行学习路线',
@@ -90,7 +90,7 @@ const docs = [
   },
   {
     id: '02-project',
-    srcPath: resolve(root, 'docs/02-电商客服Agent项目实战方案.md'),
+    srcPath: resolve(root, '02-电商客服Agent项目实战方案.md'),
     out: '02-project.html',
     meta: {
       title: '电商智能客服 Agent：项目实战方案',
@@ -132,7 +132,7 @@ const docs = [
   },
   {
     id: '03-evaluation',
-    srcPath: resolve(root, 'docs/03-评测与指标体系.md'),
+    srcPath: resolve(root, '03-评测与指标体系.md'),
     out: '03-evaluation.html',
     meta: {
       title: '评测与指标体系：把「感觉不错」变成可验证的证据',
@@ -182,7 +182,7 @@ const docs = [
   },
   {
     id: '04-execution',
-    srcPath: resolve(root, 'docs/04-12周执行清单与模板.md'),
+    srcPath: resolve(root, '04-12周执行清单与模板.md'),
     out: '04-execution.html',
     meta: {
       title: '12 周执行清单与实用模板',

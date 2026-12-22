@@ -6,7 +6,7 @@ import { reportDiagrams } from './diagrams-report.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 const root = resolve(here, '..', '..');
-const srcPath = resolve(root, 'docs/05-国内智能客服Agent竞品调研.md');
+const srcPath = resolve(root, '05-国内智能客服Agent竞品调研.md');
 const reportMd = resolve(here, 'report.md');
 const annoPath = resolve(here, 'report.annotations.json');
 const manifestPath = resolve(here, 'manifest.json');

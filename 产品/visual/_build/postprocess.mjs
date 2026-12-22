@@ -82,7 +82,6 @@ for (const item of manifest) {
   for (const [md, page] of Object.entries(MD_LINKS)) {
     html = html.split(`href="${md}"`).join(`href="${page}"`);
     html = html.split(`href="./${md}"`).join(`href="${page}"`);
-    html = html.split(`href="docs/${md}"`).join(`href="${page}"`);
   }
   html = html.replace(new RegExp(`<style id="${STYLE_ID}">[\\s\\S]*?<\\/style>\\s*`, 'g'), '');
   if (!html.includes('</head>')) throw new Error(`no </head> in ${item.out}`);
